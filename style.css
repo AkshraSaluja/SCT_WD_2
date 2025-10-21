@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.2s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator {
+  width: 340px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+}
+
+.display {
+  background: linear-gradient(145deg, #f0f0f0, #ffffff);
+  border-radius: 20px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 20px;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #333;
+  box-shadow: inset 4px 4px 10px rgba(0, 0, 0, 0.1),
+              inset -4px -4px 10px rgba(255, 255, 255, 0.5);
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+#output {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 15px;
+  height: 65px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.15),
+              -3px -3px 8px rgba(255,255,255,0.5);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.2),
+              inset -2px -2px 5px rgba(255,255,255,0.4);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.orange {
+  background: linear-gradient(135deg, #fdbb2d, #ff8800);
+  color: #fff;
+}
+
+.teal {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+}
+
+.white {
+  background: linear-gradient(145deg, #ffffff, #e8e8e8);
+  color: #333;
+}
+
+.zero {
+  grid-column: 1 / span 2;
+}
+
+.equal {
+  grid-column: 4;
+  grid-row: 5;
+}
